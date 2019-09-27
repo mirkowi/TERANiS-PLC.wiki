@@ -1,0 +1,15 @@
+Zur Installation sind folgende Schritte auszuführen:
+
+Ggf. nötige Software installieren
+
+ sudo apt-get install build-essential git cmake
+
+Source-Code herunterladen:
+
+ git clone https://github.com/mirkowi/TERANiS-PLC
+
+Übersetzen
+ cmake TERANiS-PLC && make
+
+Starten
+ ./TERANiS_PLC -mbport 5002

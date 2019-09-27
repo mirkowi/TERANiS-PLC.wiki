@@ -17,5 +17,8 @@ In der Regel kann das so bleiben.
 Wenn eine kleinere CPU-Belastung erwünscht ist, kann diese Zeit in der Datei Plc.h bei '''minCycleSetMs(1)''' vergrößert werden.
 Falls diese über 300 gestellt wird, muss auch die maximale Zykluszeit in der Datei PlcTask.h vergrößert werden, da sonst eine Warnung ausgegeben wird.
 
-
+## Programmcode ##
+Der eigentliche Programmcode wird über die Datei teranis_code.h eingebunden.
+Diese Datei wird von TERANiS generiert.
+Später soll dies unter Linux durch eine dynamische Bibliothek ersetzt werden.
  

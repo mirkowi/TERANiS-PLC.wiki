@@ -1,3 +1,6 @@
+Das Projekt ist als Grundlage für eigene Entwicklungen gedacht.
+Es ist zwar lauffähig, es sind aber immer Anpassungen an das eigene Projekt vorzunehmen.
+
 Zur Installation sind folgende Schritte auszuführen:
 
 Ggf. nötige Software installieren
@@ -8,8 +11,12 @@ Source-Code herunterladen:
 
  git clone https://github.com/mirkowi/TERANiS-PLC
 
+[[Anpassen]]
+
 Übersetzen
  cmake TERANiS-PLC && make
 
-Starten
+Starten z.B. (Der Standard MODBUS-Port 502 kann nur als root gebunden werden.)
  ./TERANiS_PLC -mbport 5002
+
+Das Programm wird ggf. auf über das Transfer-Script vom TERANiS unter einem anderen Namen gestartet. 

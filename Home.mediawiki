@@ -13,7 +13,7 @@ Source-Code herunterladen:
 
 [[Anpassen]]
 
-Übersetzen
+Übersetzen -> Alternativ [[Cross-Compilieren]]
  cmake TERANiS-PLC && make
 
 Starten z.B. (Der Standard MODBUS-Port 502 kann nur als root gebunden werden.)

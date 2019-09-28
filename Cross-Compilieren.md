@@ -37,7 +37,7 @@ Der Pfad in der ersten Zeile muss ggf. angepasst werden.
 
 ## 3. CMake ausführen
 
-'"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_TOOLCHAIN_FILE="pi.cmake" .\TERANiS-PLC -G"MinGW Makefiles"
+    "C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_TOOLCHAIN_FILE="pi.cmake" .\TERANiS-PLC -G"MinGW Makefiles"
 
 Die Ausgabe muss dann in etwa so aussehen:
 

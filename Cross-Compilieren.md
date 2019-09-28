@@ -8,6 +8,7 @@ Hier am Beispiel für den Raspberry-Pi:
 ## 1. Toolchain installieren
 
 Eine für den Raspberry passende Toolchain kann man hier finden: https://gnutoolchains.com/raspberry/
+(Ich habe raspberry-gcc6.3.0-r5.exe verwendet.)
 
 ## 2. CMake installieren
 
@@ -63,7 +64,7 @@ Die Ausgabe muss dann in etwa so aussehen:
 
 Dieser Schritt wird immer dann wiederholt, wenn im Code Änderungen durchgeführt wurden. z.B. von TERANiS.
 
-'C:/SysGCC/raspberry/bin/make'
+    C:/SysGCC/raspberry/bin/make
 
 Die Ausgabe sieht etwa so aus:
 
